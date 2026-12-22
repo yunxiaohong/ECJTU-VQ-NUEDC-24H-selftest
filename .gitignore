@@ -1,0 +1,27 @@
+# 构建产物（make / STM32 for VS Code 扩展构建输出）
+build/
+*.o
+*.d
+*.lst
+*.map
+*.elf
+*.bin
+*.hex
+*.axf
+
+# STM32 for VS Code 扩展在本机生成的本地文件
+# （openocd.cfg 与 STM32-for-VSCode.config.yaml 属于工程共享配置，保留提交）
+.vscode/
+.stm32env
+STM32Make.make
+
+# tools/ 下是仓库自带的板上旧镜像样本（README 第 7 节引用），不属于构建产物，保留提交
+!tools/flash_on_board_20261217.bin
+
+# 编辑器 / 操作系统临时文件
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*~
+.idea/
